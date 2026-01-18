@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moja spletna stran</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- JEZIKOVNI PREKLOP -->
+<div class="lang-switch">
+  <button onclick="setLanguage('en')">EN</button>
+  <button onclick="setLanguage('da')">DA</button>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">
+    <img src="images/hero.jpg" alt="Logo">
+    <span>MojaStran</span>
+  </div>
+  <nav>
+    <a id="nav1" href="#">About Us</a>
+    <a id="nav2" href="#">Regions</a>
+    <a id="nav3" href="#">News</a>
+    <a id="nav4" href="#">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h1 id="hero-title">Protecting the Arctic</h1>
+    <p id="hero-subtitle">Strength, nature, and Greenland’s identity</p>
+    <button id="hero-button">Read more</button>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section class="video-section">
+  <iframe src="https://www.youtube.com/embed/hS0wFiWpU4U" 
+          title="YouTube video player" frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+          allowfullscreen>
+  </iframe>
+</section>
+
+<!-- CARDS -->
+<section class="cards">
+  <div class="card">
+    <img src="images/hero.jpg" alt="Card 1">
+    <h3 id="card1">Arctic Regions</h3>
+  </div>
+  <div class="card">
+    <img src="images/hero.jpg" alt="Card 2">
+    <h3 id="card2">The Icy Frontier</h3>
+  </div>
+  <div class="card">
+    <img src="images/hero.jpg" alt="Card 3">
+    <h3 id="card3">Northern Strength</h3>
+  </div>
+</section>
+
+<script>
+// BESedila za EN in DA
+const texts = {
+  en: {
+    nav1: "About Us",
+    nav2: "Regions",
+    nav3: "News",
+    nav4: "Contact",
+    heroTitle: "Protecting the Arctic",
+    heroSubtitle: "Strength, nature, and Greenland’s identity",
+    heroButton: "Read more",
+    card1: "Arctic Regions",
+    card2: "The Icy Frontier",
+    card3: "Northern Strength"
+  },
+  da: {
+    nav1: "Om os",
+    nav2: "Regioner",
+    nav3: "Nyheder",
+    nav4: "Kontakt",
+    heroTitle: "Vi beskytter Arktis",
+    heroSubtitle: "Styrke, natur og Grønlands identitet",
+    heroButton: "Læs mere",
+    card1: "Arktiske regioner",
+    card2: "Den iskolde grænse",
+    card3: "Nordens styrke"
+  }
+};
+
+// Funkcija za preklop jezika
+function setLanguage(lang) {
+  document.getElementById('nav1').innerText = texts[lang].nav1;
+  document.getElementById('nav2').innerText = texts[lang].nav2;
+  document.getElementById('nav3').innerText = texts[lang].nav3;
+  document.getElementById('nav4').innerText = texts[lang].nav4;
+  document.getElementById('hero-title').innerText = texts[lang].heroTitle;
+  document.getElementById('hero-subtitle').innerText = texts[lang].heroSubtitle;
+  document.getElementById('hero-button').innerText = texts[lang].heroButton;
+  document.getElementById('card1').innerText = texts[lang].card1;
+  document.getElementById('card2').innerText = texts[lang].card2;
+  document.getElementById('card3').innerText = texts[lang].card3;
+}
+</script>
+
+</body>
+</html>
